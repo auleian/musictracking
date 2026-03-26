@@ -1,0 +1,29 @@
+{
+  "segment_duration_sec": 30,
+  "max_segment_age_sec": 3600,
+  "normalize_loudness": true,
+  "output_dir": "/data/samples",
+  "stations": [
+    {
+      "name": "GalaxyTV",
+      "type": "tv",
+      "stream_url": "https://stream.castr.com/6463248048d6cd3e143655b2/live_43351ad0f3b411ed81c78fcc31887c54/index.fmp4.m3u8",
+      "http_referrer": "https://player.castr.com/live_43351ad0f3b411ed81c78fcc31887c54"
+    },
+    {
+      "name": "RadioOne",
+      "type": "radio",
+      "stream_url": "http://radioone.ug:8000/stream"
+    },
+    {
+      "name": "NRGRadio",
+      "type": "radio",
+      "stream_url": "https://nrgug.radio/hls/stream.m3u8"
+    },
+    {
+      "name": "KFM",
+      "type": "radio",
+      "stream_url": "http://radio.kfm.co.ug:8000/stream"
+    }
+  ]
+}
